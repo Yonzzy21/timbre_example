@@ -16,6 +16,16 @@ Use `sound_decomposition_backend.ipynb` to explore and tune analysis before comm
 timbreframe/
 ├── analyze.py                        # CLI: analyze audio and write presets
 ├── presets.json                      # Instrument library (written by analyze.py)
+├── brir/
+│   ├── binaural_render.py            # CLI: offline 24-speaker BRIR binaural room simulator
+│   └── brir_loader.py                # JSON manifest loader & spatial matcher for BRIR files
+├── partials/
+│   ├── clarinet_partials/            # 24 mono harmonic WAVs for Bass Clarinet
+│   ├── cello_partials/
+│   └── trumpet_partials/
+├── brir_renderings/                  # Rendered stereo binaural output WAVs
+├── reports/                          # Speaker/BRIR mapping reports and layout plots
+├── speaker_layouts/                  # Example 24-speaker location arrays (ring, wall)
 ├── sound_decomposition_backend.ipynb # Interactive R&D for analysis and synthesis
 ├── assets/                           # Source recordings (WAV/MP3)
 └── front_end/
@@ -168,3 +178,64 @@ The UI includes:
 | `trumpet` | Trumpet |
 
 Source recordings for these live in `assets/`.
+
+---
+
+## Offline 24-Speaker Binaural Simulation (`brir/binaural_render.py`)
+
+Simulate a room with 24 speakers playing individual partials (`partials/clarinet_partials/`, or any set of partial WAVs) by loading a BRIR dataset, mapping each speaker's spatial location to a BRIR, convolving offline, and exporting a stereo binaural WAV file to `brir_renderings/`.
+
+### Additional prerequisites
+
+```bash
+pip install soundfile
+```
+
+### BRIR set format (JSON manifest)
+
+Create a JSON file (e.g. `manifest.json` or `locations.json`) mapping each stereo WAV BRIR file to its `[azimuth, elevation]` (or `[azimuth, elevation, radius]`) location:
+
+```json
+[
+  { "location": [0, 0], "file": "brir_az0_el0.wav" },
+  { "location": [15, 0], "file": "brir_az15_el0.wav" }
+]
+```
+
+Or pass 24 stereo BRIR WAV files directly via `--brir-files`.
+
+### Quick examples
+
+Inspect available locations in a BRIR set:
+
+```bash
+python brir/binaural_render.py --brir-set /path/to/brirs/manifest.json --list-brirs
+```
+
+Render the 24 `clarinet_partials` using a speaker layout config (writes output WAV to `brir_renderings/`, report to `reports/`, and optional layout plot PNG):
+
+```bash
+python brir/binaural_render.py \
+  --brir-set brirs/iosr/manifest.json \
+  --config speaker_layouts/clarinet_24_wall.json \
+  --plot
+```
+
+Pass an inline array of `[azimuth, elevation]` speaker locations directly:
+
+```bash
+python brir/binaural_render.py \
+  --partials-dir partials/clarinet_partials \
+  --brir-set brirs/iosr/manifest.json \
+  --locations '[[0,0],[15,0],[30,0],...]' \
+  --output brir_renderings/clarinet_binaural.wav
+```
+
+Or pass 24 explicit BRIR files (one per speaker partial, in harmonic order):
+
+```bash
+python brir/binaural_render.py \
+  --partials-dir partials/clarinet_partials \
+  --brir-files /path/to/spk01.wav /path/to/spk02.wav ... \
+  --output brir_renderings/clarinet_binaural.wav
+```

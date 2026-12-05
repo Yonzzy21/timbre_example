@@ -1,0 +1,428 @@
+{
+  "output": "brir_renderings/clarinet_binaural_half_ring.wav",
+  "stats": {
+    "sample_rate": 48000,
+    "num_speakers": 24,
+    "num_samples": 449536,
+    "duration_seconds": 9.365333333333334,
+    "raw_peak_linear": 0.03960346105374608,
+    "normalization_factor": 1.0,
+    "final_peak_linear": 0.03960346105374608,
+    "final_peak_dbfs": -28.045337164893354
+  },
+  "brir_set": {
+    "source": "brirs/iosr/manifest.json",
+    "format": "json",
+    "count": 3456
+  },
+  "speakers": [
+    {
+      "speaker_index": 0,
+      "partial": "harmonic_01_139Hz.wav",
+      "target_location": [
+        86.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 240,
+        "label": "brir_0240_az+85.0_el+0.0",
+        "azimuth": 85.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0240_az+85.0_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 1,
+      "partial": "harmonic_02_279Hz.wav",
+      "target_location": [
+        78.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 168,
+        "label": "brir_0168_az+77.5_el+0.0",
+        "azimuth": 77.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0168_az+77.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 2,
+      "partial": "harmonic_03_409Hz.wav",
+      "target_location": [
+        71.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 96,
+        "label": "brir_0096_az+70.0_el+0.0",
+        "azimuth": 70.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0096_az+70.0_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 3,
+      "partial": "harmonic_04_549Hz.wav",
+      "target_location": [
+        63.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 24,
+        "label": "brir_0024_az+62.5_el+0.0",
+        "azimuth": 62.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0024_az+62.5_el+0.0.wav"
+      },
+      "match_error": 1.249999999999603
+    },
+    {
+      "speaker_index": 4,
+      "partial": "harmonic_05_689Hz.wav",
+      "target_location": [
+        56.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 246,
+        "label": "brir_0246_az+55.0_el+0.0",
+        "azimuth": 55.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0246_az+55.0_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 5,
+      "partial": "harmonic_06_829Hz.wav",
+      "target_location": [
+        48.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 174,
+        "label": "brir_0174_az+47.5_el+0.0",
+        "azimuth": 47.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0174_az+47.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 6,
+      "partial": "harmonic_07_968Hz.wav",
+      "target_location": [
+        41.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 102,
+        "label": "brir_0102_az+40.0_el+0.0",
+        "azimuth": 40.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0102_az+40.0_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 7,
+      "partial": "harmonic_08_1098Hz.wav",
+      "target_location": [
+        33.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 30,
+        "label": "brir_0030_az+32.5_el+0.0",
+        "azimuth": 32.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0030_az+32.5_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 8,
+      "partial": "harmonic_09_1238Hz.wav",
+      "target_location": [
+        26.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 242,
+        "label": "brir_0242_az+25.0_el+0.0",
+        "azimuth": 25.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0242_az+25.0_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 9,
+      "partial": "harmonic_10_1378Hz.wav",
+      "target_location": [
+        18.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 170,
+        "label": "brir_0170_az+17.5_el+0.0",
+        "azimuth": 17.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0170_az+17.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 10,
+      "partial": "harmonic_11_1518Hz.wav",
+      "target_location": [
+        11.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 98,
+        "label": "brir_0098_az+10.0_el+0.0",
+        "azimuth": 10.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0098_az+10.0_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 11,
+      "partial": "harmonic_12_1647Hz.wav",
+      "target_location": [
+        3.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 26,
+        "label": "brir_0026_az+2.5_el+0.0",
+        "azimuth": 2.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0026_az+2.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 12,
+      "partial": "harmonic_13_1787Hz.wav",
+      "target_location": [
+        -3.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 247,
+        "label": "brir_0247_az-5.0_el+0.0",
+        "azimuth": -5.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0247_az-5.0_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 13,
+      "partial": "harmonic_14_1927Hz.wav",
+      "target_location": [
+        -11.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 175,
+        "label": "brir_0175_az-12.5_el+0.0",
+        "azimuth": -12.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0175_az-12.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 14,
+      "partial": "harmonic_15_2067Hz.wav",
+      "target_location": [
+        -18.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 103,
+        "label": "brir_0103_az-20.0_el+0.0",
+        "azimuth": -20.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0103_az-20.0_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 15,
+      "partial": "harmonic_16_2207Hz.wav",
+      "target_location": [
+        -26.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 31,
+        "label": "brir_0031_az-27.5_el+0.0",
+        "azimuth": -27.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0031_az-27.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 16,
+      "partial": "harmonic_17_2336Hz.wav",
+      "target_location": [
+        -33.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 241,
+        "label": "brir_0241_az-35.0_el+0.0",
+        "azimuth": -35.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0241_az-35.0_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 17,
+      "partial": "harmonic_18_2476Hz.wav",
+      "target_location": [
+        -41.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 169,
+        "label": "brir_0169_az-42.5_el+0.0",
+        "azimuth": -42.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0169_az-42.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 18,
+      "partial": "harmonic_19_2616Hz.wav",
+      "target_location": [
+        -48.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 97,
+        "label": "brir_0097_az-50.0_el+0.0",
+        "azimuth": -50.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0097_az-50.0_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 19,
+      "partial": "harmonic_20_2756Hz.wav",
+      "target_location": [
+        -56.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 25,
+        "label": "brir_0025_az-57.5_el+0.0",
+        "azimuth": -57.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0025_az-57.5_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 20,
+      "partial": "harmonic_21_2896Hz.wav",
+      "target_location": [
+        -63.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 251,
+        "label": "brir_0251_az-65.0_el+0.0",
+        "azimuth": -65.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0251_az-65.0_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    },
+    {
+      "speaker_index": 21,
+      "partial": "harmonic_22_3025Hz.wav",
+      "target_location": [
+        -71.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 179,
+        "label": "brir_0179_az-72.5_el+0.0",
+        "azimuth": -72.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0179_az-72.5_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 22,
+      "partial": "harmonic_23_3165Hz.wav",
+      "target_location": [
+        -78.75,
+        0
+      ],
+      "matched_brir": {
+        "index": 107,
+        "label": "brir_0107_az-80.0_el+0.0",
+        "azimuth": -80.0,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0107_az-80.0_el+0.0.wav"
+      },
+      "match_error": 1.2500000000001863
+    },
+    {
+      "speaker_index": 23,
+      "partial": "harmonic_24_3305Hz.wav",
+      "target_location": [
+        -86.25,
+        0
+      ],
+      "matched_brir": {
+        "index": 35,
+        "label": "brir_0035_az-87.5_el+0.0",
+        "azimuth": -87.5,
+        "elevation": 0.0,
+        "radius": 2.4,
+        "source": "/Users/jonathandavid/Documents/GitHub/timbre_example/brirs/iosr/brir_0035_az-87.5_el+0.0.wav"
+      },
+      "match_error": 1.2499999999998945
+    }
+  ]
+}

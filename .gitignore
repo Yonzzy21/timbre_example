@@ -69,3 +69,9 @@ trumpet_partials/harmonic_11_2799Hz.wav
 trumpet_partials/harmonic_12_3090Hz.wav
 trumpet_partials/harmonic_13_3369Hz.wav
 clarinet_partials/
+partials/
+brir_renderings/
+*.sofa
+brirs/
+__pycache__/
+**/__pycache__/
